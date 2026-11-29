@@ -1,0 +1,278 @@
+﻿traffic light
+fire hydrant
+stop sign
+Speed limit (20)
+Speed limit (30)
+Speed limit (50)
+Speed limit (60)
+Speed limit (70)
+Speed limit (80)
+End of speed limit (80)
+Speed limit (100)
+Speed limit (120)
+No passing
+No passing for vehicles over 3.5 metric tons
+Right-of-way at the next intersection
+Priority road
+Yield
+Stop
+No vehicles
+Vehicles over 3.5 metric tons prohibited
+No entry
+General caution
+Dangerous curve to the left
+Dangerous curve to the right
+Double curve
+Bumpy road
+Slippery road
+Road narrows on the right
+Road work
+Traffic signals
+Pedestrians
+Children crossing
+Bicycles crossing
+Beware of ice/snow
+Wild animals crossing
+End of all speed and passing limits
+Turn right ahead
+Turn left ahead
+Ahead only
+Go straight or right
+Go straight or left
+Keep right
+Keep left
+Roundabout mandatory
+End of no passing
+End of no passing by vehicles over 3.5 metric to
+pl80
+Quay/Waterfront on right
+No pedestrians
+ph4.2
+i8
+Zigzag road (first right)
+Cross traffic intersection
+pa13
+im
+Merging traffic left
+pl90
+il70
+No trailers
+pm55
+pl60
+ip
+No straight ahead
+pdd
+wc
+i2r
+Slow (Chinese character 慢)
+pmr
+No trucks
+pl15
+pm10
+pss
+Two-way traffic
+No left turn for trucks
+Bridge ahead
+Lane following distance
+Rear-end collision risk
+pw3.5
+iz
+Train crossing (no barrier)
+Ferry crossing
+p1n
+pr70
+Weight limit 10t
+No parking
+pg
+ph5.3
+Pass either side
+il80
+Height limit 3.5m
+pbm
+pm5
+Uneven road
+Traffic congestion warning
+Road narrows both sides (zigzag)
+pm40
+ph4
+Traffic signal ahead
+i4
+Tunnel ahead
+ph2.6
+pl70
+ph5.5
+i14
+i11
+No motor vehicles
+Checkpoint (Chinese characters)
+No stopping
+pr60
+pm13
+ph4.5
+No handcarts
+No bicycles
+Tunnel with entry restrictions
+pl5
+Landslide warning (left)
+pr10
+No cycle rickshaws
+i4l
+pr30
+pw4.2
+Merging traffic from right
+No left or right turn
+ph3
+i9
+Merging traffic from left
+Two-way traffic again
+pa8
+pt
+pr45
+Y-junction (right merge)
+pl30
+pcs
+pctl
+pr50
+ph4.4
+pm46
+pm35
+i15
+pa12
+pclr
+i1
+pcd
+pbp
+pcr
+Speed bump
+ps
+pm8
+Road narrows on left
+End of 40 km/h speed limit
+Wheelchair users warning
+ph2.9
+ph1.8
+No parking and no stopping
+No left turn
+Wild animal crossing
+No trucks or tractors
+No entry
+pa14
+Fog ahead (Chinese character 雾)
+ph3.2
+No U-turn
+ph2.5
+Landslide from left
+Children crossing
+pw3
+pw4.5
+i12
+ph4.3
+phclr
+i10
+pr5
+i13
+Two-way intersection
+No tractors
+Bump
+No honking
+Falling rocks from right
+Right curve ahead
+il50
+No cargo tricycles
+pr40
+No straight or left turn
+Steep descent (left)
+pl20
+ph4.8
+pnlc
+ph3.3
+Dip in the road
+ph2.1
+Lane shift ahead
+pm30
+No vehicles carrying explosive goods
+No right turn for cars
+pl40
+Rain/slippery conditions
+pmb
+Speed limit 40 km/h
+i6
+pr20
+No straight or right turn
+ph3.8
+pm50
+pm25
+i2
+Side road from right
+Road narrows on right
+Cycle crossing
+pl120
+ph2.8
+i7
+Road narrows both sides
+pm1.5
+pm2.5
+Road work
+pm15
+ph5
+Y-junction (left merge)
+pw3.2
+pw2.5
+pl10
+il60
+Merging traffic right
+Obstacle bypass right
+Strong wind area
+pl100
+pr80
+No right turn
+pl110
+Pedestrian crossing
+Cattle crossing
+T-intersection
+ph2
+No motorcycles
+il100
+Steep incline (uphill right)
+Keep right of obstacle
+ph2.4
+pr100
+No goods tricycles
+ph3.5
+Yield (Chinese character 让)
+pcl
+pl35
+No goods tricycles
+Residential area
+pa6
+phcs
+Left curve ahead
+No vehicles (blank red circle)
+Falling rocks from left
+Stop (Chinese character 停)
+Steep incline (uphill left)
+pl25
+il110
+No three-wheelers
+Railway crossing with barrier
+pn-2
+Thunderstorm warning
+Slippery road
+General caution
+Roundabout ahead
+pm20
+Quay/Waterfront on left
+pmblr
+Width limit 3m
+i5
+il90
+Side road from left
+Axle weight limit (10t)
+pl50
+pl65
+Icy road conditions
+ph2.2
+pm2
+i3
+pa18
+pw4

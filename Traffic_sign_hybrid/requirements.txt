@@ -1,0 +1,18 @@
+# Core imaging & ML
+opencv-contrib-python
+numpy
+scikit-learn
+scikit-image
+imgaug
+tqdm
+pyyaml
+joblib
+Pillow
+
+# Deep learning (CPU or GPU as you need)
+torch
+torchvision
+
+# Keras (if using TF-backed Keras)
+tensorflow
+keras

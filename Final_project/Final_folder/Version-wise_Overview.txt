@@ -1,0 +1,294 @@
+﻿Road Sign Detection Project - Version-wise Overview
+
+Version 1: Basic Color-based Road Sign Detection
+
+Overview:
+
+Version 1 uses simple color segmentation in HSV color space, morphological filtering, and contour detection to identify road signs based on their distinctive colors.
+
+Key Features:
+	•	Color Segmentation: Detects signs in Red, Blue, Yellow, and optionally White.
+	•	Morphological Filtering: Noise removal and contour enhancement.
+	•	Contour Detection: Bounding boxes around potential road signs.
+
+Required Libraries:
+	•	opencv-python
+	•	numpy
+	•	matplotlib
+
+Install with:pip install opencv-python numpy matplotlib Running Version 1:python ID_1.py
+Version 2: Shape-based Detection Pipeline
+
+Overview:
+
+Grayscale preprocessing with edge detection and shape-based contour recognition improves detection robustness.
+
+Key Features:
+	•	Edge Detection (Canny)
+	•	Morphological Operations
+	•	Shape Recognition: Triangles, rectangles, circles identified via vertices count.
+
+Required Libraries:
+	•	opencv-python
+	•	numpy
+
+Install with:pip install opencv-python numpy
+Running Version 2:python ID_2.py
+Version 3: Class-based Hybrid Shape-Color Detection
+
+Overview:
+
+Introduces a structured class-based system combining explicit color segmentation and advanced shape analysis.
+
+Key Features:
+	•	Class-based architecture
+	•	Dominant Color Determination
+	•	Advanced Shape Classification
+	•	Detailed Detection Reporting
+
+Required Libraries:
+	•	opencv-python
+	•	numpy
+	•	matplotlib
+
+Install with:pip install opencv-python numpy matplotlib
+Running Version 3:python ID_3.py
+Version 4: HOG Features and Circular Detection
+
+Overview:
+
+Explicit HOG feature extraction and circular sign detection (via Hough Transform) enhance detection precision.
+
+Key Features:
+	•	HOG Feature Extraction
+	•	Circular Hough Transform
+	•	Structured Training Data Handling
+	•	Improved Visualization Tools
+
+Required Libraries:
+	•	opencv-python
+	•	numpy
+	•	matplotlib
+	•	scikit-image
+
+Install with:pip install opencv-python numpy matplotlib scikit-image
+Running Version 4:python ID_4.py
+Version 5: Machine Learning Integration (SVM Classifier)
+
+Overview:
+
+Implements an SVM classifier for road sign detection, optimizing performance via GridSearchCV hyperparameter tuning.
+
+Key Features:
+	•	SVM Classifier
+	•	GridSearchCV Tuning
+	•	Non-Maximum Suppression (NMS)
+	•	Detailed Visualization
+
+Required Libraries:
+	•	opencv-python
+	•	numpy
+	•	matplotlib
+	•	scikit-image
+	•	scikit-learn
+	•	tqdm
+	•	joblib
+
+Install with:pip install opencv-python numpy matplotlib scikit-image scikit-learn tqdm joblib
+Running Version 5:python ID_5.py
+Version 6: Annotation-based Data Handling
+
+Overview:
+
+Precise annotation-driven approach for training and validation, enhanced with texture-based confidence scoring (LBP).
+
+Key Features:
+	•	Annotation-based Loading
+	•	Validation Pipeline
+	•	LBP-based Texture Analysis
+	•	Robust Error Handling
+
+Required Libraries:
+	•	opencv-python
+	•	numpy
+	•	matplotlib
+	•	scikit-image
+	•	scikit-learn
+	•	tqdm
+	•	joblib
+	•	json
+
+Install with:pip install opencv-python numpy matplotlib scikit-image scikit-learn tqdm joblib
+Running Version 6:python ID_6.py
+
+Ensure annotations (JSON files) are properly structured and placed:
+Version 7: CNN Transfer Learning & Hybrid Features
+
+Overview:
+
+Employs hybrid feature extraction combining CNN (VGG16), HOG, and LBP. Advanced candidate generation via selective search and adaptive methods.
+
+Key Features:
+	•	CNN Feature Extraction (VGG16)
+	•	Hybrid Features (CNN + HOG + LBP)
+	•	Selective Search Region Proposal
+	•	Multi-scale Detection
+	•	Data Augmentation
+
+Required Libraries:
+	•	opencv-python
+	•	opencv-contrib-python
+	•	numpy
+	•	matplotlib
+	•	scikit-image
+	•	scikit-learn
+	•	tensorflow
+	•	tqdm
+	•	joblib
+Install with:pip install opencv-python opencv-contrib-python numpy matplotlib scikit-image scikit-learn tensorflow tqdm joblib
+Running Version 7:python ID_7.py
+
+Ensure datasets and annotations are properly structured.
+
+Version 8: Circular Sign Refinement & Improved Documentation
+
+Overview:
+
+Adds optional circular sign detection refinement (Hough Transform), clearer code documentation, and error handling.
+
+Key Features:
+	•	Circular Hough Transform Refinement
+	•	Improved Documentation
+	•	Enhanced Exception Handling
+
+Required Libraries:
+	•	Same as Version 7.
+
+Install with:pip install opencv-python opencv-contrib-python numpy matplotlib scikit-image scikit-learn tensorflow tqdm joblib
+Running Version 8:
+
+Ensure required libraries and paths:python ID_8.py
+
+Version 9: Enhanced Candidate Detection and Hybrid Feature Extraction
+
+Overview:
+
+Version 9 significantly improves road sign detection accuracy and robustness by introducing a sophisticated hybrid feature extraction method combining CNN, HOG, and LBP, enhanced candidate generation via adaptive color thresholding, selective search, and multi-scale image pyramid processing. It leverages Support Vector Machine (SVM) classifiers with optimized hyperparameter tuning.
+
+Key Features:
+	•	Hybrid Feature Extraction:
+	•	CNN (VGG16): Deep features from the pre-trained VGG16 model (block5_pool layer).
+	•	HOG (Histogram of Oriented Gradients): Captures structural and gradient information.
+	•	LBP (Local Binary Patterns): Provides robust texture descriptors.
+	•	Enhanced Candidate Region Generation:
+	•	Adaptive Thresholding: HSV color space-based thresholding with a focus on capturing diverse sign colors (red, blue, yellow).
+	•	Selective Search: Region proposals for a comprehensive detection strategy.
+	•	Multi-scale Detection: Uses an image pyramid to handle varying sign sizes.
+	•	Non-Maximum Suppression (NMS):
+	•	Reduces redundant detections and improves overall detection precision.
+	•	Classifier (SVM):
+	•	Utilizes GridSearchCV for hyperparameter tuning, evaluating both linear and RBF kernels with regularization parameter C.
+	•	Visualization and Results:
+	•	Clear visualizations demonstrating original images, adaptive masks, raw detections, and refined results.
+	•	Systematic saving of detection outputs.
+
+⸻
+
+Required Libraries for Version 9:
+	•	opencv-python
+	•	opencv-contrib-python (for selective search)
+	•	numpy
+	•	matplotlib
+	•	scikit-image
+	•	scikit-learn
+	•	tensorflow (with Keras API)
+	•	tqdm
+	•	joblib
+
+Install via pip if needed:
+pip install opencv-python opencv-contrib-python numpy matplotlib scikit-image scikit-learn tensorflow tqdm joblib Running Version 9:
+	1.	Ensure directory paths for training, testing, and validation are set correctly within the script.
+	2.	Prepare your dataset with images named to reflect their labels (e.g., stop_01.jpg for a “stop” sign).
+	3.	Run the script:python ID_9.py Data Directory Structure for Version 9:
+
+Ensure the following folder structure:project_root/
+├── selected_train/
+│      ├── images/
+│      └── annotations/
+├── selected_test/
+│      ├── images/
+│      └── annotations/
+└── selected_val/
+        ├── images/
+        └── annotations/ Output:
+	•	Trained classifier saved as trained_classifier.pkl.
+	•	Classified test/validation results saved in classified_results folders.
+	•	Detailed evaluation reports and visualizations generated automatically.
+
+
+Version 10: Advanced ML-Based Detection & Classification
+
+Overview:
+
+Most advanced implementation featuring sophisticated hybrid feature extraction, adaptive thresholding, selective search, multi-scale detection, SVM classifier with GridSearchCV tuning, and refined visualization.
+
+Key Features:
+	•	CNN (VGG16) + HOG + LBP Hybrid Features
+	•	Selective Search & Adaptive Thresholding
+	•	Multi-scale Image Pyramid Detection
+	•	SVM Classifier (GridSearchCV)
+	•	Soft Non-Maximum Suppression (NMS)
+	•	Detailed Visualization & Evaluation
+
+Required Libraries:
+	•	opencv-python
+	•	opencv-contrib-python
+	•	numpy
+	•	matplotlib
+	•	scikit-image
+	•	scikit-learn
+	•	tensorflow
+	•	tqdm
+	•	joblib
+	•	json
+
+Install with:pip install opencv-python opencv-contrib-python numpy matplotlib scikit-image scikit-learn tensorflow tqdm joblib
+Running Version 10:python ID_10.py
+
+Set directory paths correctly and ensure your dataset annotations match image filenames:
+
+
+
+Dataset Segregation Script
+
+Overview:
+
+Provided Python script (data_segregation.py) segregates annotations and corresponding images into training, testing, and validation sets.
+
+Required Libraries:
+	•	os
+	•	shutil
+	•	random
+	•	tqdm
+
+Install with:pip install tqdm Running Data Segregation:python file.py
+
+Ensure paths within the script match your local dataset paths: project_root/
+├── selected_train/
+│      ├── annotations/
+│      └── images/
+├── selected_test/
+│      ├── annotations/
+│      └── images/
+└── selected_val/
+        ├── annotations/
+        └── images/
+
+
+
+
+
+
+pip install -r requirements.txt
+
+-

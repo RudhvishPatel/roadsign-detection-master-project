@@ -1,0 +1,50 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# traffic_sign_hybrid/configs/params.yaml
+# ──────────────────────────────────────────────────────────────────────────────
+
+# 1) I/O & device
+input_images_dir: "road_sign_images"
+output_dir: "output"
+device: "cuda:0"
+
+# 2) Preprocessing
+denoise:
+  method: "classical"
+  model_path: ""
+
+normalize:
+  apply_hist_eq: true
+  apply_contrast_stretch: true
+
+# 3) Detector: YOLOv8
+detector:
+  yolov8:
+    model_path: "yolov8_weights/yolov8m.pt"
+    conf_threshold: 0.40
+    iou_threshold: 0.45
+    device: "cuda:0"
+
+  faster_rcnn:
+    num_classes: 43
+    conf_threshold: 0.50
+    weights_path: ""
+
+# 4) Classifier
+classifier:
+  resnet_gtsrb:
+    checkpoint_path: "resnet_weights/resnet18_gtsrb.pth"
+    conf_threshold: 0.50
+    device: "cuda:0"
+
+  svm_hybrid:
+    pkl_path: "svm_weights/trained_classifier-1.pkl"
+
+# 5) NMS
+nms_iou_threshold: 0.50
+
+# 6) Class name files
+gtsrb_classes_file: "configs/gtsrb_classes.txt"
+combined_classes_file: "configs/combined_classes.txt"
+
+# 7) Dataset descriptor
+combined_dataset: "configs/combined_dataset.yaml"

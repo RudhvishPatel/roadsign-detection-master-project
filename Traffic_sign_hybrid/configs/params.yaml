@@ -1,0 +1,17 @@
+svm:
+  C_values: [0.1, 1, 10]
+
+cnn:
+  batch_size: 32
+  learning_rate: 0.0001
+  epochs: 10
+
+thresholds:
+  min_area: 200
+  max_area: 1500
+  small_area_threshold: 500
+
+augmentation:
+  num_versions_per_patch: 5
+  rotation_range: [-10, 10]
+  noise_std: [5, 20]

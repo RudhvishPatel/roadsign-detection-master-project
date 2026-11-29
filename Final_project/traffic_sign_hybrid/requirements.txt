@@ -1,0 +1,26 @@
+# ──────────────────────────────────────────────────────────────────────
+# traffic_sign_hybrid/requirements.txt
+# 
+# 1) Core utilities
+numpy>=1.19.5
+opencv-python>=4.5.3.56
+PyYAML>=5.4.1
+Pillow>=8.2.0
+matplotlib>=3.4.0
+tqdm>=4.60.0
+
+# 2) PyTorch & TorchVision (for ResNet classifier, Faster R-CNN, optional denoiser)
+torch>=1.12.0
+torchvision>=0.13.0
+
+# 3) Ultralytics YOLOv8 (for YOLO detector)
+ultralytics>=8.0.9
+
+# 4) YAML/JSON/XML parsing (all built-in except PyYAML)
+#    - json, xml.etree, csv, shutil are part of the Python standard library
+
+# 5) (Optional) If you use a PyTorch‐based denoiser or metrics
+# torchmetrics>=0.6.0
+
+# 6) Logging, etc. (logging is built-in)
+# ──────────────────────────────────────────────────────────────────────

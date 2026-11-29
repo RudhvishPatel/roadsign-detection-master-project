@@ -1,0 +1,32 @@
+Title: A Hybrid Framework for Road Sign Detection and Classification using YOLOv8m, Hybrid Feature-Based SVM Filtering, and ResNet18 Classifier
+
+Authors: Rudhvish Patel, [Co-Author Names if any]
+
+Affiliation: Jarvis College of Computing and Digital Media, DePaul University
+
+---
+
+## Abstract
+
+This research presents a robust, real-time road sign detection and classification system utilizing a four-stage hybrid pipeline. The process begins with YOLOv8m for initial detection, followed by a candidate filtering step using handcrafted and deep features (HOG, LBP, VGG16), refined via an SVM classifier. Soft Non-Maximum Suppression (Soft-NMS) is applied to preserve overlapping sign predictions, after which ResNet18 performs the final classification. This modular pipeline leverages datasets including GTSRB, TT100K, COCO, and custom dashcam footage. Results indicate high performance with improved precision and interpretability compared to pure deep learning models. This method addresses key challenges in background clutter rejection and supports real-time deployment.
+
+---
+
+## 1. Introduction
+
+Autonomous driving systems rely heavily on the accurate detection and interpretation of traffic signs to ensure safe and lawful navigation. With increasing urbanization, the diversity and density of road signs have also grown, posing challenges in visibility, language variance, and contextual interpretation. Traditional computer vision approaches often fall short when dealing with the variability and complexity of real-world environments. To bridge this gap, our research focuses on a deep learning-based hybrid pipeline that detects, filters, classifies, and reads road signs in real time using high-performance models optimized through iterative experimentation.
+
+We hypothesized that combining the localization strength of YOLOv8m with a hybrid feature-based candidate filtering step using SVM, followed by a deep classifier such as ResNet18, would outperform monolithic models in both accuracy and false positive rejection. Additionally, integrating Optical Character Recognition (OCR) modules into the pipeline enhances the system’s capability to understand multilingual signs, an essential feature for global applications.
+
+Our contributions are fivefold:
+1. A high-performance, real-time four-stage pipeline integrating YOLOv8m, hybrid SVM filtering, and ResNet18.
+2. A novel hybrid descriptor combining HOG, LBP, and VGG16 features for robust candidate filtering.
+3. Cross-domain dataset utilization to improve generalizability.
+4. Integration of multilingual OCR using TrOCR and Tesseract for character recognition on signs.
+5. Modular experimentation framework supporting real-time embedded deployment.
+
+---
+
+... [Rest of sections 2 to 12 were in the full canvas and can be retrieved]
+
+---

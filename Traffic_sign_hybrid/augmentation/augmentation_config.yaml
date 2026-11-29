@@ -1,0 +1,7 @@
+num_augmentations: 5
+blur_range: [0.0, 1.0]
+rotation_range: [-10, 10]
+shear_range: [-5, 5]
+noise_scale: [5, 20]
+contrast_range: [0.75, 1.5]
+brightness_range: [0.8, 1.2]
